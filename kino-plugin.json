@@ -1,0 +1,23 @@
+{
+  "id": "shinchaneros",
+  "name": "ShinChaneros",
+  "version": "1.0.0",
+  "apiVersion": 2,
+  "entry": "plugin.js",
+  "description": "Episodios y películas de Shin Chan y Doraemon en castellano desde ShinChaneros.",
+  "author": "fabripuntocom",
+  "homepage": "https://shinchaneros.tv",
+  "hosts": [
+    "shinchaneros.tv",
+    "play.shinchaneros.tv"
+  ],
+  "capabilities": [
+    "search",
+    "home",
+    "browse",
+    "episodes",
+    "resolve",
+    "download"
+  ],
+  "color": "#E53935"
+}
